@@ -27,7 +27,7 @@
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,mongodb,python,php,git,docker,postman,maven&perline=6" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,mongodb,python,php,git,docker,postman,maven&perline=12" alt="Tech Stack" />
 </div>
 
 ---
@@ -36,13 +36,19 @@
 
 <div align="center">
   <a href="https://github.com/Apollonic/workshop-springboot4-jpa">
-    <img height="135" src="https://github-readme-stats.vercel.app/api/pin/?username=Apollonic&repo=workshop-springboot4-jpa&theme=tokyonight&hide_border=true" alt="workshop-springboot4-jpa" />
+    <img width="48%" src="./assets/projects/workshop-springboot4-jpa.svg" alt="workshop-springboot4-jpa" />
   </a>
   <a href="https://github.com/Apollonic/dao-jdbc">
-    <img height="135" src="https://github-readme-stats.vercel.app/api/pin/?username=Apollonic&repo=dao-jdbc&theme=tokyonight&hide_border=true" alt="dao-jdbc" />
+    <img width="48%" src="./assets/projects/dao-jdbc.svg" alt="dao-jdbc" />
   </a>
+</div>
+
+<div align="center">
   <a href="https://github.com/Apollonic/ChatBot_ia_python">
-    <img height="135" src="https://github-readme-stats.vercel.app/api/pin/?username=Apollonic&repo=ChatBot_ia_python&theme=tokyonight&hide_border=true" alt="ChatBot_ia_python" />
+    <img width="48%" src="./assets/projects/chatbot-ia-python.svg" alt="ChatBot_ia_python" />
+  </a>
+  <a href="https://github.com/Apollonic/Analise_de_dados">
+    <img width="48%" src="./assets/projects/analise-de-dados.svg" alt="Analise_de_dados" />
   </a>
 </div>
 
