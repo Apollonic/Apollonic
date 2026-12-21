@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Apollo Nicolas — Back-end Developer" />
+  <img src="./assets/hero.svg" alt="Apollo Nicolas — Software Developer" />
 </div>
 
 <br/>
@@ -18,22 +18,17 @@
 
 ---
 
-### `GET /api/v1/apollo`
+## ✨ About Me
 
-```json
-{
-  "developer": "Apollo Nicolas",
-  "role": "Back-end Intern & College Student",
-  "location": "Brazil (UTC-3)",
-  "core_interests": ["REST APIs", "Layered Architecture", "Relational & NoSQL Databases"],
-  "daily_stack": ["Java", "Spring Boot", "MySQL", "PostgreSQL", "MongoDB", "Docker", "Git", "Postman"],
-  "currently": "Expanding my open-source back-end project library"
-}
-```
+I'm a **college student and software development intern** based in Brazil. I enjoy building well-structured applications, working with **Java, APIs, and databases**, and exploring **Python, data analysis, and automation** along the way.
+
+- 💻 **Currently:** Interning in software development while pursuing my degree
+- 🧠 **Interests:** Software architecture, APIs, relational & NoSQL databases
+- 🚀 **Next up:** Expanding my GitHub with new practical projects
 
 ---
 
-### `STACK /api/v1/technologies`
+## 🛠️ Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,mongodb,python,php,git,docker,postman,maven&perline=6" alt="Tech Stack" />
@@ -41,7 +36,7 @@
 
 ---
 
-### `PROJECTS /api/v1/featured`
+## 📌 Featured Projects
 
 <div align="center">
   <a href="https://github.com/Apollonic/workshop-springboot4-jpa">
@@ -57,7 +52,7 @@
 
 ---
 
-### `METRICS /api/v1/telemetry`
+## 📊 GitHub Activity
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=Apollonic&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
@@ -72,5 +67,5 @@
 <br/>
 
 <div align="center">
-  <sub>HTTP 200 OK · Designed &amp; built by <b>Apollo Nicolas</b></sub>
+  <sub>Crafted by <b>Apollo Nicolas</b></sub>
 </div>
