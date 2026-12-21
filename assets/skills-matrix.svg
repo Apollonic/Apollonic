@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 175" width="100%" role="img" aria-label="Apollo Nicolas - Skill Matrix">
+  <defs>
+    <linearGradient id="smBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d12" />
+      <stop offset="100%" stop-color="#121620" />
+    </linearGradient>
+    <pattern id="smGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#161b26" stroke-width="1" />
+    </pattern>
+  </defs>
+  <style>
+    .smSans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .smMono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <rect x="0" y="0" width="900" height="175" rx="14" fill="url(#smBg)" />
+  <rect x="0" y="0" width="900" height="175" rx="14" fill="url(#smGrid)" />
+
+  <text x="32" y="34" fill="#7aa2f7" font-size="11" font-weight="700" letter-spacing="1.5" class="smMono">SKILL MATRIX · EXPERIENCE TIERS</text>
+
+  <!-- Tier 1 -->
+  <rect x="32" y="50" width="268" height="102" rx="10" fill="#10141d" />
+  <text x="48" y="74" fill="#9ece6a" font-size="11" font-weight="700" class="smMono">DAILY PRACTICE</text>
+  <text x="48" y="100" fill="#f8fafc" font-size="13.5" font-weight="600" class="smSans">Java · Spring Boot · SQL</text>
+  <text x="48" y="124" fill="#94a3b8" font-size="12" class="smSans">Git · Postman · REST APIs</text>
+
+  <!-- Tier 2 -->
+  <rect x="316" y="50" width="268" height="102" rx="10" fill="#10141d" />
+  <text x="332" y="74" fill="#7aa2f7" font-size="11" font-weight="700" class="smMono">BUILT PROJECTS WITH</text>
+  <text x="332" y="100" fill="#f8fafc" font-size="13.5" font-weight="600" class="smSans">Python · MySQL · Docker</text>
+  <text x="332" y="124" fill="#94a3b8" font-size="12" class="smSans">Pandas · Scikit-learn · Streamlit</text>
+
+  <!-- Tier 3 -->
+  <rect x="600" y="50" width="268" height="102" rx="10" fill="#10141d" />
+  <text x="616" y="74" fill="#7dcfff" font-size="11" font-weight="700" class="smMono">EXPANDING INTO</text>
+  <text x="616" y="100" fill="#f8fafc" font-size="13.5" font-weight="600" class="smSans">PostgreSQL · MongoDB</text>
+  <text x="616" y="124" fill="#94a3b8" font-size="12" class="smSans">JUnit 5 · JWT · CI/CD</text>
+</svg>
