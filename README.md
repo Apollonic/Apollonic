@@ -51,13 +51,7 @@
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Apollonic&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Apollonic&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img height="175" src="https://streak-stats.demolab.com/?user=Apollonic&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Apollonic&theme=tokyonight&utcOffset=-3" alt="Productive Time" />
 </div>
 
 <br/>
