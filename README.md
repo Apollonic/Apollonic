@@ -18,13 +18,9 @@
 
 ---
 
-## ✨ About Me
-
-I'm a **college student and software development trainee** based in Brazil. I enjoy building clean, structured applications — working on **APIs, business logic, and databases** with **Java**, while also exploring **Python, data analysis, and automation**.
-
-- 💻 **Currently:** Working as a software development trainee while completing my degree
-- 🧠 **Interests:** Software architecture, REST APIs, relational & NoSQL databases
-- 🚀 **Next up:** Expanding my GitHub with practical, production-style projects
+<div align="center">
+  <img src="./assets/about.svg" alt="About Apollo Nicolas" />
+</div>
 
 ---
 

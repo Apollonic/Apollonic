@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 155" width="100%" role="img" aria-label="About Apollo Nicolas">
+  <defs>
+    <linearGradient id="abBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d12" />
+      <stop offset="100%" stop-color="#121620" />
+    </linearGradient>
+    <pattern id="abGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#161b26" stroke-width="1" />
+    </pattern>
+  </defs>
+  <style>
+    .abSans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .abMono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .abFlow { stroke-dasharray: 4 6; animation: abFlowAnim 1.8s linear infinite; }
+    @keyframes abFlowAnim { from { stroke-dashoffset: 20; } to { stroke-dashoffset: 0; } }
+  </style>
+
+  <rect x="1.5" y="1.5" width="897" height="152" rx="14" fill="url(#abBg)" stroke="#232836" stroke-width="1.5" />
+  <rect x="1.5" y="1.5" width="897" height="152" rx="14" fill="url(#abGrid)" />
+
+  <!-- Left About Narrative -->
+  <rect x="34" y="26" width="3" height="102" rx="1.5" fill="#7aa2f7" opacity="0.85" />
+  <text x="50" y="40" fill="#7aa2f7" font-size="11" font-weight="700" letter-spacing="1.5" class="abMono">ABOUT ME</text>
+  <text x="50" y="68" fill="#e2e8f0" font-size="14" font-weight="500" class="abSans">I'm a college student and software development trainee in Brazil.</text>
+  <text x="50" y="92" fill="#94a3b8" font-size="13.5" class="abSans">I focus on building clean back-end systems — connecting APIs, business</text>
+  <text x="50" y="114" fill="#94a3b8" font-size="13.5" class="abSans">logic, and databases with Java, while also exploring Python &amp; data.</text>
+
+  <!-- Right Mini Code & Flow Summary -->
+  <rect x="526" y="20" width="342" height="114" rx="10" fill="#10141d" stroke="#252c3b" />
+  <line x1="548" y1="44" x2="548" y2="108" stroke="#7aa2f7" stroke-width="1.3" class="abFlow" />
+
+  <circle cx="548" cy="44" r="3.5" fill="#10141d" stroke="#7aa2f7" stroke-width="1.4" />
+  <text x="562" y="48" fill="#94a3b8" font-size="11.5" class="abMono">role</text>
+  <text x="614" y="48" fill="#e2e8f0" font-size="11.5" class="abMono">= "Trainee &amp; Student"</text>
+
+  <circle cx="548" cy="76" r="3.5" fill="#10141d" stroke="#7aa2f7" stroke-width="1.4" />
+  <text x="562" y="80" fill="#94a3b8" font-size="11.5" class="abMono">focus</text>
+  <text x="614" y="80" fill="#e2e8f0" font-size="11.5" class="abMono">= "APIs, Logic &amp; DBs"</text>
+
+  <circle cx="548" cy="108" r="3.5" fill="#10141d" stroke="#9ece6a" stroke-width="1.4" />
+  <text x="562" y="112" fill="#94a3b8" font-size="11.5" class="abMono">next</text>
+  <text x="614" y="112" fill="#9ece6a" font-size="11.5" class="abMono">= "Ship new Java projects"</text>
+</svg>
