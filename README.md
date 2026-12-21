@@ -48,16 +48,10 @@
 
 ---
 
-## 📊 GitHub Activity
+## 🎯 Skill Matrix
 
 <div align="center">
   <img src="./assets/skills-matrix.svg" alt="Skill Matrix" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Apollonic&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <br/>
