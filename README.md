@@ -2,8 +2,6 @@
   <img src="./assets/hero.svg" alt="Apollo Nicolas — Software Developer" />
 </div>
 
-<br/>
-
 <div align="center">
   <a href="https://www.linkedin.com/in/apollo-nicolas-nascimento-878779341/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -16,23 +14,23 @@
   </a>
 </div>
 
----
+<br/>
 
 <div align="center">
   <img src="./assets/about.svg" alt="About Apollo Nicolas" />
 </div>
 
----
+<br/>
 
-## 🛠️ Tech Stack
+### Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,mongodb,python,php,git,docker,postman,maven&perline=12" alt="Tech Stack" />
 </div>
 
----
+<br/>
 
-## 📌 Featured Projects
+### Featured Projects
 
 <div align="center">
   <a href="https://github.com/Apollonic/workshop-springboot4-jpa">
@@ -50,18 +48,4 @@
   <a href="https://github.com/Apollonic/Analise_de_dados">
     <img width="48%" src="./assets/projects/analise-de-dados.svg" alt="Analise_de_dados" />
   </a>
-</div>
-
----
-
-## 🎯 Skill Matrix
-
-<div align="center">
-  <img src="./assets/skills-matrix.svg" alt="Skill Matrix" />
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>Crafted by <b>Apollo Nicolas</b></sub>
 </div>
