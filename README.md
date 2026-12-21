@@ -37,12 +37,3 @@ Back-end developer in progress focused on building REST APIs, database integrati
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Apollonic&show_icons=true&theme=tokyonight" alt="Apollo's GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Apollonic&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Apollonic&show_icons=true&theme=tokyonight"/>
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Apollonic&layout=compact&theme=tokyonight">
-</p>
