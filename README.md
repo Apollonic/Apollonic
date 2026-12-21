@@ -6,13 +6,13 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/apollo-nicolas-nascimento-878779341/">
-    <img src="https://img.shields.io/badge/LinkedIn-Apollo%20Nicolas-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Apollo%20Nicolas-11151e?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
   </a>
   <a href="mailto:apollo.nicolas00@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-1a1b27?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-apollo.nicolas00%40gmail.com-11151e?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" />
   </a>
   <a href="https://github.com/Apollonic">
-    <img src="https://img.shields.io/badge/GitHub-Apollonic-1a1b27?style=for-the-badge&logo=github&logoColor=c0caf5" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Apollonic-11151e?style=for-the-badge&logo=github&logoColor=e2e8f0" alt="GitHub" />
   </a>
 </div>
 
@@ -20,11 +20,11 @@
 
 ## ✨ About Me
 
-I'm a **college student and software development intern** based in Brazil. I enjoy building well-structured applications, working with **Java, APIs, and databases**, and exploring **Python, data analysis, and automation** along the way.
+I'm a **college student and software development intern** based in Brazil. I enjoy building clean, structured applications — working on **APIs, business logic, and databases** with **Java**, while also exploring **Python, data analysis, and automation**.
 
-- 💻 **Currently:** Interning in software development while pursuing my degree
-- 🧠 **Interests:** Software architecture, APIs, relational & NoSQL databases
-- 🚀 **Next up:** Expanding my GitHub with new practical projects
+- 💻 **Currently:** Interning in software development while completing my degree
+- 🧠 **Interests:** Software architecture, REST APIs, relational & NoSQL databases
+- 🚀 **Next up:** Expanding my GitHub with practical, production-style projects
 
 ---
 
