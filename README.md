@@ -6,13 +6,13 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/apollo-nicolas-nascimento-878779341/">
-    <img src="https://img.shields.io/badge/LinkedIn-Apollo%20Nicolas-11151e?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:apollo.nicolas00@gmail.com">
-    <img src="https://img.shields.io/badge/Email-apollo.nicolas00%40gmail.com-11151e?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/Apollonic">
-    <img src="https://img.shields.io/badge/GitHub-Apollonic-11151e?style=for-the-badge&logo=github&logoColor=e2e8f0" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-24292E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </div>
 
